@@ -1,0 +1,21 @@
+body {
+  background-color: #222;
+  color: white;
+  font-family: sans-serif;
+  display: grid;
+  place-items: center;
+  height: 100vh;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+
+li {
+  background: #444;
+  padding: 10px 20px;
+  border-radius: 8px;
+}
